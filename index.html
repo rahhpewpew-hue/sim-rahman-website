@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sim Rahman 律师事务所</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 页头 -->
+  <header>
+    <div class="logo">
+      <h1>Sim Rahman 律师事务所</h1>
+      <p>为您提供专业的法律服务，帮助您解决问题。</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">服务</a></li>
+        <li><a href="#testimonials">客户评价</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 首页 -->
+  <section id="home">
+    <h2>欢迎来到 Sim Rahman 律师事务所</h2>
+    <p>我们为您提供专业、可靠的法律咨询和服务，帮助您解决生活和商业中的各类法律问题。</p>
+    <a href="#contact" class="cta-button">立即联系我们</a>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about">
+    <h2>关于我们</h2>
+    <p>Sim Rahman 律师事务所成立于XXXX年，致力于为客户提供高质量的法律服务。我们的团队由经验丰富的律师组成，专注于各类法律事务。</p>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services">
+    <h2>我们的服务</h2>
+    <div class="service">
+      <h3>合同法律服务</h3>
+      <p>我们提供专业的合同法律服务，包括合同起草、审核和风险评估。</p>
+    </div>
+    <div class="service">
+      <h3>公司法务</h3>
+      <p>我们为公司提供全方位的法律支持，包括公司设立、股东协议、商业合同等。</p>
+    </div>
+    <div class="service">
+      <h3>劳动法咨询</h3>
+      <p>我们帮助企业和员工解决劳动争议，确保法律合规并保护合法权益。</p>
+    </div>
+  </section>
+
+  <!-- 客户评价 -->
+  <section id="testimonials">
+    <h2>客户评价</h2>
+    <div class="review">
+      <h3>张先生</h3>
+      <p>★★★★★</p>
+      <p>Sim Rahman 律师事务所帮助我解决了复杂的合同纠纷，服务非常专业，效率也很高！</p>
+    </div>
+    <div class="review">
+      <h3>李女士</h3>
+      <p>★★★★☆</p>
+      <p>专业、高效的服务，虽然过程较长，但最终我得到了满意的结果。非常感谢！</p>
+    </div>
+  </section>
+
+  <!-- 联系我们 -->
+  <section id="contact">
+    <h2>联系我们</h2>
+    <form action="submit_form.php" method="post">
+      <label for="name">姓名:</label>
+      <input type="text" id="name" name="name" required><br>
+
+      <label for="email">电子邮箱:</label>
+      <input type="email" id="email" name="email" required><br>
+
+      <label for="phone">联系电话:</label>
+      <input type="tel" id="phone" name="phone"><br>
+
+      <label for="message">留言内容:</label>
+      <textarea id="message" name="message" rows="4" required></textarea><br>
+
+      <button type="submit">提交</button>
+    </form>
+
+    <h3>或者通过在线咨询联系我们</h3>
+    <button onclick="openChat()">立即咨询</button>
+
+    <!-- 在线咨询窗口 -->
+    <div id="chat-window" class="chat-window" style="display:none;">
+      <div class="chat-header">
+        <h3>与我们在线联系</h3>
+        <button onclick="closeChat()">关闭</button>
+      </div>
+      <div class="chat-body">
+        <div class="messages"></div>
+      </div>
+      <textarea id="chat-input" placeholder="请输入您的问题..."></textarea>
+      <button onclick="sendMessage()">发送</button>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer>
+    <p>&copy; 2025 Sim Rahman 律师事务所 | 所有权利保留</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
